@@ -1,2 +1,4 @@
 testing.py
 .vscode
+__pycache__/
+*.py[cod]
